@@ -11,6 +11,7 @@ This is a collection of small utilities and reverse-engineering observations, no
 - [Internal compiler diagnostics and flag sweep](compiler-debug/)
 - [Thumb long-branch generation: Build 805 vs. 848](experiments/thumb-long-branch/)
 - [Experimental Thumb integer register allocator model](regalloc/)
+- [Assembly, ELF byte comparison and Thumb layout utilities](matching/)
 
 ## Scope
 
