@@ -8,6 +8,8 @@ This is a collection of small utilities and reverse-engineering observations, no
 
 - [Running ADS command-line tools on Linux with Wibo](wibo/README.md)
 - [Experimental MFC42 compatibility shim](wibo/mfc42-shim/)
+- [Internal compiler diagnostics and flag sweep](compiler-debug/)
+- [Thumb long-branch generation: Build 805 vs. 848](experiments/thumb-long-branch/)
 
 ## Scope
 
