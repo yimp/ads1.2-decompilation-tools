@@ -1,0 +1,13 @@
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.log
+*.dat
+*.lic
+__pycache__/
+/local/
+/toolchain/
+/wibo-x86_64

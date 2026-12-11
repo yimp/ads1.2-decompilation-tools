@@ -1,0 +1,8 @@
+LIBRARY MSVCRT.dll
+EXPORTS
+ malloc
+ free
+ puts
+ exit
+ printf
+ fflush
