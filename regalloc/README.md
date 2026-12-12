@@ -80,3 +80,5 @@ A separate 12-call pressure probe tested locally yielded 75 nodes, 85/85 exact e
 - Equality of modeled events is not proof of semantic equivalence or identical linked code.
 
 This directory contains only the Python implementation, small original C probes, numeric fixture data and documentation. See also [compiler diagnostics](../compiler-debug/).
+
+See [input collection status](input-collection.md) and [local ICODE analysis](../icode/) for the current limits of obtaining a graph and its allocation metadata.

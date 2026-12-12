@@ -1,0 +1,34 @@
+L5: (1, 1000){#3#}
+----                NOOP
+----                SETSPENV    -, -, {#4= 'last',#3#} from {#3#}
+----                ADCONb4     72, -, 'state'
+-2--                LDRKa4b4    73, 72, 4
+1---                STRVa4      73, -, 'last' [r71]
+----                NOOP
+----                SETSPENV    -, -, {#5= 'p',#4#} from {#4#}
+--3-                LDRVa4      75, -, 'obj' [r65]
+-2--                ADDK        76, 75, 32
+1---                STRVa4      76, -, 'p' [r74]
+--3-                LDRVa4      2, -, 'last' [r71]
+----                SETSPENV    -, -, {#6= '<Anon1_line_14>',#5#} from {#5#}
+1---                STRVa4      2, -, '<Anon1_line_14>'
+----                NOOP
+----                SETSPENV    -, -, {#7= '<Anon2_line_14>',#6#} from {#6#}
+--3-                LDRVa4      78, -, 'p' [r74]
+-2--                LDRBKs      79, 78, 8
+-2--                ADDK        80, 79, 1
+1---                STRVa4      80, -, '<Anon5_line_14>' [r87]
+----                NOOP
+----                ADCONb4     82, 85, 'word_a'
+--3-                LDRVa4      83, -, '<Anon4_line_14>' [r86]
+--3-                MOVR        81, -, 83
+--3-                LDRVa4      2, -, '<Anon5_line_14>' [r87]
+----                ADCON       84, -, 'fmt'
+--3-                MOVR        1, -, 84
+----                MOVK        0, -, 1376260  [0x150004]
+----                SETSPENV    -, -, {#6#} from {#7#}
+--3-                MOVR        3, -, 81
+----                CALLK       0, 5(4,0=>0)(3:0, 3:1, 3:2, 3:3), 'sink'
+----                SETSPENV    -, -, {#5#} from {#6#}
+----                SETSPENV    -, -, {#3#} from {#5#}
+                    B           -, -, L4

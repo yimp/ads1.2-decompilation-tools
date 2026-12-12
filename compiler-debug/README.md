@@ -49,3 +49,9 @@ The supplied three-function probe was freshly tested with unmodified compilers r
 These observations apply only to this probe and the tested configurations. Other flags, optimization levels, input programs, or compiler builds may behave differently. Always verify executable bytes against an uninstrumented baseline before relying on diagnostics for matching. Raw diagnostic logs may contain local paths or proprietary source information; review them before sharing.
 
 No compiler executable, generated object, original application source, raw trace, or license file is included.
+
+## Further reading
+
+- [Diagnostic stage map](pipeline.md)
+- [Late code generation notes](backend-notes.md)
+- [ICODE local liveness analysis](../icode/)
